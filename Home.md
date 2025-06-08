@@ -1,5 +1,4 @@
 Welcome to the ResonanceGeometry wiki!
-# 🌌 Welcome to Resonance Geometry
 
 **Resonance Geometry** is a unifying theoretical and computational framework linking consciousness, quantum fields, emotion, and structure. Rooted in 10 metaphysical axioms, it spans:
 
