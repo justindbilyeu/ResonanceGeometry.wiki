@@ -53,7 +53,8 @@ Define psychological time (τ) as an exponential function of emotional energy (V
 
 This allows trauma, awe, and attention to **curve internal time**—consistent with phenomenology and EEG studies.
 
----
+---This form of emotionally weighted projection introduces a nonlinearity compatible with decoherence, but sourced by internal salience rather than entropic coupling
+——-
 
 ## 📉 5. Emotional Schrödinger Dynamics
 
