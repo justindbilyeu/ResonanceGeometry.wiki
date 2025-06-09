@@ -1,40 +1,50 @@
-Welcome to the ResonanceGeometry wiki!
+# 🌀 Welcome to the Resonance Geometry Wiki
 
-**Resonance Geometry** is a unifying theoretical and computational framework linking consciousness, quantum fields, emotion, and structure. Rooted in 10 metaphysical axioms, it spans:
+**Resonance Geometry** is a unifying theoretical and computational framework linking consciousness, quantum fields, emotional dynamics, and geometric structure.
 
-- Hilbert space dynamics
-- Emotional geometry
-- Collapse operators
-- Simulations with PyTorch and Mathematica
-- Experimental predictions via EEG and fMRI
+Rooted in **10 metaphysical axioms**, the framework integrates:
 
-> “Awareness collapses possibility into form through emotionally curved resonance fields.”
+- Hilbert space collapse dynamics  
+- Emotional resonance geometry  
+- Conformal-causal manifolds  
+- Simulations in PyTorch and Wolfram Language  
+- Experimental predictions via EEG/fMRI coherence states
 
----
-
-## 📜 Explore the Axioms
-
-- [Axioms Overview](./Axioms)
-- [Axiom 1: Awareness Projects Possibility](./Axiom1)
+> *“Awareness collapses possibility into form through emotionally curved resonance fields.”*
 
 ---
 
-## 🔬 Simulations & Experiments
+## 📚 Codex of Axioms
 
-- [Simulation Models](./Simulations)
-- [Experimental Predictions](./ExperimentalPredictions)
+Explore the metaphysical and mathematical foundations:
 
----
-
-## 📘 Foundations
-
-- [Mathematical Framework](./MathematicalFramework)
-- [Glossary](./Glossary)
-- [References](./References)
+- [📘 Codex I–V: Foundational Geometry](./Codex-I–V:-Foundational-Geometry)  
+- [🧠 Codex VI–IX: Observer Dynamics](./Codex-VI–IX:-Observer-Dynamics)  
+- [🧮 Resonance Field Equations](./Resonance-Field-Equations)
 
 ---
 
-## 🧠 Start With: Axiom #1
+## 🔬 Simulations & Predictions
 
-Read the deep dive into consciousness as a collapse operator:  
-➡️ [Axiom1: Awareness Projects Possibility](./Axiom1)
+Modeling collapse and coherence across mind-space:
+
+- [🌀 Simulation Models](./Simulation-Models)  
+- [🧪 Experimental Predictions](./Experimental-Predictions)
+
+---
+
+## 🏗 Foundations & Reference
+
+- [📐 Mathematical Framework](./Mathematical-Framework)  
+- [🗂 Glossary of Terms](./Glossary)  
+- [📚 References & Citations](./References)
+
+---
+
+## 🚀 Get Started with Axiom #1
+
+Begin the journey with a deep dive into consciousness as a collapse operator:
+
+➡️ [Axiom 1: Awareness Projects Possibility](./Axiom1)
+
+---
