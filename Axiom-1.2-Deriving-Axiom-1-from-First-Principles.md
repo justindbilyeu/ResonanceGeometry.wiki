@@ -121,16 +121,4 @@ That field is what we call **emotion**.
 
 ---
 
-flowchart TD
-    A[Quantum Superposition<br>Unmanifest States<br>𝓗_unmanifest]
-    A -->|Emotion Field ℰ(α)| B[Weighted Inner Product<br>⟨ψ₁|ψ₂⟩ = ∫ ψ₁*ψ₂ e^(–βℰ(α)) dα]
-    B -->|Emotional Projection 𝒞| C[Collapse Operator<br>𝒞: 𝓗_unmanifest → 𝓗_manifest]
-    C --> D[Conscious State<br>Realized Experience<br>𝓗_manifest]
-    C --> E[Subjective Time τ<br>τ ∝ e^(–λV(α))]
-    style A fill:#dbeafe,stroke:#1e3a8a
-    style B fill:#fef3c7,stroke:#92400e
-    style C fill:#fce7f3,stroke:#9d174d
-    style D fill:#dcfce7,stroke:#15803d
-    style E fill:#e0f2fe,stroke:#0369a1
-
 ## ➕ Next: [Codex I–V: Foundational Geometry](Codex-I–V:-Foundational-Geometry)
