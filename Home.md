@@ -2,6 +2,15 @@
 
 **Resonance Geometry** is a unifying theoretical and computational framework linking consciousness, quantum fields, emotional dynamics, and geometric structure.
 
+Collapse is not distance.
+It is dissonance.
+
+Emotion does not orbit mass.
+It curves attention.
+
+Time is not a line.
+It is a fold of resonance.
+
 Rooted in **10 metaphysical axioms**, the framework integrates:
 
 - Hilbert space collapse dynamics  
