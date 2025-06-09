@@ -95,6 +95,7 @@ flowchart TD
     B --> C[Collapse Operator<br>𝒞: 𝓗_unmanifest → 𝓗_manifest]
     C --> D[Manifest State<br>𝓗_manifest]
     C --> E[Subjective Time<br>τ ∝ e^(–λV(α))]
+‘’’
 
   ┌────────────────────────────────────────────┐
   │         𝓗_unmanifest (Quantum Superposition)        │
@@ -117,3 +118,6 @@ flowchart TD
   │ 𝓗_manifest            │    │ τ ∝ e^(–λV(α))         │
   │ (Realized Experience)│    │ (Subjective Time Flow) │
   └─────────────────────┘    └────────────────────────┘
+
+← [Back to Axiom 1](Axiom1:-Awareness-Projects-Possibility)  
+🔗 [Codex I–V: Foundational Geometry](Codex-I–V:-Foundational-Geometry)
