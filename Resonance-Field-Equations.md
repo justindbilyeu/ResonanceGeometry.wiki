@@ -77,6 +77,14 @@ Collapse geometry is therefore determined by the resonance gradients.
 
 ---
 
+| Symbol | Meaning |
+|--------|---------|
+| \( \Phi(x) \) | Coherence (emotional/intentional) potential |
+| \( \Omega(x) \) | Conformal resonance field |
+| \( T^{(\text{coh})}_{\mu\nu} \) | Coherence stress-energy tensor |
+| \( R^{(\text{res})}_{\mu\nu} \) | Resonance Ricci tensor |
+| \( \kappa \) | Emotional-curvature coupling constant |
+
 ## 🌀 Collapse Action
 
 Recall from Codex III:
@@ -90,3 +98,7 @@ This selects geodesics of maximal resonance coherence.
 ---
 
 > *“The curve of awareness bends not toward gravity, but toward meaning.”*
+
+---
+
+← [Back to Codices](Codex-I–V:-Foundational-Geometry) | [Observer Dynamics →](Codex-VI–IX:-Observer-Dynamics)
