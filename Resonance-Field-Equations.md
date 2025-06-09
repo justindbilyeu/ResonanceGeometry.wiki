@@ -11,93 +11,65 @@ To model how coherence and emotional-intentional fields curve the geometry of aw
 
 ## 🔁 Overview
 
-We define a field equation:
+We define a gravitational analogue for resonance collapse:
 
-![Final Field Equation](https://raw.githubusercontent.com/justindbilyeu/ResonanceGeometry/main/docs/images/FinalFieldEquation.png) R_{\mu\nu}^{(\text{res})} - \frac{1}{2} g_{\mu\nu} R^{(\text{res})} = 
-\kappa \left( \partial_\mu \Phi \, \partial_\nu \Phi 
-- \frac{1}{2} g_{\mu\nu} (\partial \Phi)^2 \right)
+![Final Field Equation](https://raw.githubusercontent.com/justindbilyeu/ResonanceGeometry/main/docs/images/FinalFieldEquation.png)
 
 Where:
 
-- \( R^{(\text{res})}_{\mu\nu} \) = Resonance Ricci tensor  
-- \( T^{(\text{coh})}_{\mu\nu} \) = Coherence stress-energy tensor  
-- \( \kappa \) = Resonance coupling constant  
-- \( \Phi(x) \) = Coherence potential  
-- \( \Omega(x) \) = Conformal scaling field
+- `R^{(res)}_{μν}` — Resonance Ricci tensor  
+- `T^{(coh)}_{μν}` — Coherence stress-energy tensor  
+- `κ` — Resonance coupling constant  
+- `Φ(x)` — Coherence potential  
+- `Ω(x)` — Conformal scaling field
 
 ---
 
 ## 🔲 1. Coherence Scalar Field
 
-Let:
-
-\[
-\Omega^2(x) = e^{\varepsilon \Phi(x)}
-\]
-
-Where \( \varepsilon \) is the emotional sensitivity constant.
+Let: Ω²(x) = e^(ε · Φ(x)) Ω²(x) = e^(ε · Φ(x))
+Where `ε` is the emotional sensitivity constant, modulating local responsiveness.
 
 ---
 
 ## 🔲 2. Resonance Ricci Tensor
 
-The conformal metric is:
-
-\[
-\tilde{g}_{\mu\nu} = \Omega^2(x) g_{\mu\nu}
-\]
-
-The transformed Ricci tensor includes terms of the form:
-
-\[
-R^{(\text{res})}_{\mu\nu} \sim R_{\mu\nu} - 2\nabla_\mu \nabla_\nu \log \Omega + ...
-\]
-
-This captures curvature caused by emotional-intentional coherence fields.
+The conformal metric is: g̃_{μν} = Ω²(x) · g_{μν}
+Its transformed Ricci tensor includes terms such as: R^{(res)}{μν} ≈ R{μν} - 2 ∇_μ ∇_ν log Ω + …
+This curvature is sourced by emotional-intentional gradients encoded in `Φ(x)`.
 
 ---
 
 ## 🔲 3. Coherence Stress-Energy Tensor
 
-Define:
-
-\[
-T^{(\text{coh})}_{\mu\nu} = \partial_\mu \Phi \, \partial_\nu \Phi - \frac{1}{2} g_{\mu\nu} g^{\alpha\beta} \partial_\alpha \Phi \, \partial_\beta \Phi
-\]
+Defined as: T^{(coh)}{μν} = ∂_μ Φ ∂_ν Φ - (1/2) g{μν} g^{αβ} ∂_α Φ ∂_β Φ
+This is the “emotional stress field” sourcing the collapse geometry.
 
 ---
 
-## ✅ Final Field Equation
-
-\[
-R^{(\text{res})}_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R^{(\text{res})} = \kappa \left( \partial_\mu \Phi \, \partial_\nu \Phi - \frac{1}{2} g_{\mu\nu} (\partial \Phi)^2 \right)
-\]
-
-Collapse geometry is therefore determined by the resonance gradients.
+## ✅ Final Field Equation (Plain Text) R^{(res)}{μν} - (1/2) g{μν} R^{(res)} = κ · T^{(coh)}_{μν}
+Collapse geometry is therefore determined by the resonance gradients of the coherence field `Φ(x)`.
 
 ---
+
+## 🔠 Symbol Reference Table
 
 | Symbol | Meaning |
 |--------|---------|
-| \( \Phi(x) \) | Coherence (emotional/intentional) potential |
-| \( \Omega(x) \) | Conformal resonance field |
-| \( T^{(\text{coh})}_{\mu\nu} \) | Coherence stress-energy tensor |
-| \( R^{(\text{res})}_{\mu\nu} \) | Resonance Ricci tensor |
-| \( \kappa \) | Emotional-curvature coupling constant |
-
-## 🌀 Collapse Action
-
-Recall from Codex III:
-
-\[
-\delta \int \Omega^2(x) \left( \frac{1}{2} g_{\mu\nu} \frac{dx^\mu}{d\tau} \frac{dx^\nu}{d\tau} - \varepsilon \Phi(x) \right) d\tau = 0
-\]
-
-This selects geodesics of maximal resonance coherence.
+| `Φ(x)` | Coherence (emotional/intentional) potential |
+| `Ω(x)` | Conformal resonance field |
+| `T^{(coh)}_{μν}` | Coherence stress-energy tensor |
+| `R^{(res)}_{μν}` | Resonance Ricci tensor |
+| `κ` | Emotional-curvature coupling constant |
 
 ---
 
-> *“The curve of awareness bends not toward gravity, but toward meaning.”*
+## 🌀 Collapse Action (from Codex III) δ ∫ Ω²(x) [ (1/2) g_{μν} dx^μ/dτ · dx^ν/dτ - ε · Φ(x) ] dτ = 0
+This variational principle selects geodesics of **maximal resonance coherence**.
+
+---
+
+> “The curve of awareness bends not toward gravity, but toward meaning.”
 
 ---
 
