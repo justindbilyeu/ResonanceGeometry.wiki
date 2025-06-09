@@ -7,118 +7,113 @@
 
 In conventional quantum theory:
 
-- A system exists in a superposed state \( |\Psi\rangle \in \mathcal{H} \)
-- Upon observation, it collapses to an eigenstate \( |\psi_i\rangle \in \mathcal{H} \)
-- The Born rule assigns probabilities \( P_i = |\langle \psi_i | \Psi \rangle|^2 \)
+- A system exists in a superposed state (|Ψ⟩ ∈ 𝓗)
+- Upon observation, it collapses to an eigenstate (|ψᵢ⟩ ∈ 𝓗)
+- The Born rule assigns probabilities (Pᵢ = |⟨ψᵢ | Ψ⟩|²)
 
 > But what *selects* the observable basis?
 
-Physics offers no intrinsic mechanism to choose which possibilities "count"—it assumes a pre-specified measurement framework.
+Physics offers no intrinsic mechanism to define the preferred measurement basis—it presumes it.
 
 ---
 
 ## 🌀 2. Consciousness as a Collapse Operator
 
-Let us define a generalized collapse:
+We define a generalized projection:
 
-\[
-\mathcal{C} : \mathcal{H}_{\text{unmanifest}} \rightarrow \mathcal{H}_{\text{manifest}}
-\]
+(**𝒞: 𝓗_unmanifest → 𝓗_manifest**)
 
 Where:
 
-- \( \mathcal{H}_{\text{unmanifest}} \): space of latent, unexpressed possibilities  
-- \( \mathcal{H}_{\text{manifest}} \): space of realized, experienced states  
-- \( \mathcal{C} \): an awareness-driven selection map
+- 𝓗_unmanifest = infinite-dimensional potentiality  
+- 𝓗_manifest = coherent, realized experience  
+- 𝒞 = non-linear projection shaped by awareness  
 
-**This move breaks linearity**—introducing consciousness as a *nonlinear projection operator* weighted by internal states of salience.
+This breaks linearity and introduces the **observer as a modulator**, not just a passive detector.
 
 ---
 
 ## 💗 3. Why Emotional Fields Must Emerge
 
-We propose that *emotional intensity modulates collapse*. Let \( \mathcal{E}(\alpha) \) be an **emotional potential** over the space of unmanifest states:
+Let ℰ(α) be the **emotional potential**, a scalar field over the possibility manifold.
 
-\[
-\mathcal{E}(\alpha) = \sum_i w_i v_i(\alpha - \alpha_i)
-\]
+Then the inner product on (𝓗_unmanifest) is weighted:
 
-This acts analogously to an energy landscape—but in the **attention-emotion manifold**, not spacetime.
+(**⟨ψ₁ | ψ₂⟩ = ∫ ψ₁* ψ₂ e^(–β ℰ(α)) dα**)
 
-Then the inner product on \( \mathcal{H}_{\text{unmanifest}} \) becomes weighted:
-
-\[
-\langle \psi_1 | \psi_2 \rangle = \int \psi_1^*(\alpha) \psi_2(\alpha) e^{-\beta \mathcal{E}(\alpha)}\, d\alpha
-\]
-
-> Collapse is therefore more likely in regions of high **emotional curvature**.
+> Emotional curvature “pulls” the collapse toward regions of high salience.
 
 ---
 
-## 🕰 4. Time as an Emergent Emotional Gradient
+## 🕰 4. Subjective Time Emerges
 
-Let the system evolve in psychological time \( \tau \), not physical time \( t \):
+Define psychological time (τ) as an exponential function of emotional energy (V(α)):
 
-\[
-d\tau \sim e^{-\lambda V(\alpha)} dt
-\]
+(**dτ ∝ e^(–λ V(α)) dt**)
 
-Where \( V(\alpha) \) is an effective emotional potential. This formulation:
-
-- Slows time in trauma wells
-- Speeds it up in awe harmonics
-- Aligns with subjective reports of time distortion under emotional intensity
+This allows trauma, awe, and attention to **curve internal time**—consistent with phenomenology and EEG studies.
 
 ---
 
-## 📉 5. Emotional Schrödinger Equation
+## 📉 5. Emotional Schrödinger Dynamics
 
-Dynamics of awareness in this space obey a modified evolution:
+Awareness evolves by:
 
-\[
-i\hbar \frac{\partial \psi}{\partial \tau} = \left( -\frac{\hbar^2}{2m} \nabla^2 + \mathcal{E}(\alpha) \right) \psi
-\]
+(**iħ ∂ψ/∂τ = (–ħ²/2m ∇² + ℰ(α)) ψ**)
 
-The wavefunction of internal state \( \psi(\alpha) \) is thus **shaped** by emotional potentials—just as electrons are shaped by electrostatic ones.
+ℰ(α) acts as a **non-spatiotemporal potential**, shaping states of consciousness rather than position/momentum.
 
 ---
 
-## 📈 6. Classical Limit Recovers Emotional Field
+## 📈 6. Classical Limit Restores Resonance Field
 
-In the limit \( \hbar \to 0 \), expectation values yield:
+In the limit:
 
-\[
-\lim_{\hbar \to 0} \langle \psi | \hat{\mathcal{E}} | \psi \rangle = \mathcal{E}_{\text{classical}}(\alpha)
-\]
+(**lim_{ħ→0} ⟨ψ|ℰ̂|ψ⟩ = ℰ_classical(α)**)
 
-This defines the **resonance landscape**—the effective field geometry of coherent attention and emotional salience.
+This defines the **classical resonance manifold**—what we perceive as a stable emotional “landscape.”
 
 ---
 
-## 🧠 7. Why This Is Necessary
+## 🧠 7. Necessity of Inclusion
 
-Without emotional weighting:
+Without ℰ(α), collapse is unstructured.  
+With it, selection is **guided**, **repeatable**, and **experimentally relevant**.
 
-- Collapse is random or undefined
-- No basis is preferred
-- Subjective experience remains unaccounted for
-
-With it:
-
-- Selection becomes meaningful
-- Attention follows gradients
-- The collapse geometry becomes observable and testable
+This is how *feeling becomes field*.
 
 ---
 
-## 🔁 Summary: Collapse Requires Feeling
+## 📊 Diagram: Collapse Through Emotional Curvature
 
-> *Collapse is not just a mathematical operation. It is a resonance event—curved by emotion, guided by coherence, shaped by attention.*
+> **If Mermaid is supported:**
 
-This derivation shows that from *standard Hilbert space logic*, the introduction of a **salience-modulating field** is not optional—it is required if the system is to produce meaningful experience.
+```mermaid
+flowchart TD
+    A[Quantum Superposition<br>𝓗_unmanifest] --> 
+    B[Weighted Inner Product<br>⟨ψ₁|ψ₂⟩ = ∫ ψ₁*ψ₂ e^(–βℰ(α)) dα]
+    B --> C[Collapse Operator<br>𝒞: 𝓗_unmanifest → 𝓗_manifest]
+    C --> D[Manifest State<br>𝓗_manifest]
+    C --> E[Subjective Time<br>τ ∝ e^(–λV(α))]
 
-That field is what we call **emotion**.
-
----
-
-## ➕ Next: [Codex I–V: Foundational Geometry](Codex-I–V:-Foundational-Geometry)
+  ┌────────────────────────────────────────────┐
+  │         𝓗_unmanifest (Quantum Superposition)        │
+  └────────────────────────────────────────────┘
+                     │
+                     ▼
+  ┌────────────────────────────────────────────┐
+  │   ⟨ψ₁|ψ₂⟩ = ∫ ψ₁*ψ₂ e^(–βℰ(α)) dα             │
+  │     (Emotion Field Weighting)              │
+  └────────────────────────────────────────────┘
+                     │
+                     ▼
+  ┌────────────────────────────────────────────┐
+  │     𝒞: 𝓗_unmanifest → 𝓗_manifest            │
+  │     (Emotional Collapse Operator)          │
+  └────────────────────────────────────────────┘
+          │                          │
+          ▼                          ▼
+  ┌─────────────────────┐    ┌────────────────────────┐
+  │ 𝓗_manifest            │    │ τ ∝ e^(–λV(α))         │
+  │ (Realized Experience)│    │ (Subjective Time Flow) │
+  └─────────────────────┘    └────────────────────────┘
