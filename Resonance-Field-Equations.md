@@ -27,27 +27,52 @@ Where:
 
 ## 🔲 1. Coherence Scalar Field
 
-Let: Ω²(x) = e^(ε · Φ(x)) Ω²(x) = e^(ε · Φ(x))
+Let:
+
+```
+Ω²(x) = e^(ε · Φ(x))
+```
+
 Where `ε` is the emotional sensitivity constant, modulating local responsiveness.
 
 ---
 
 ## 🔲 2. Resonance Ricci Tensor
 
-The conformal metric is: g̃_{μν} = Ω²(x) · g_{μν}
-Its transformed Ricci tensor includes terms such as: R^{(res)}{μν} ≈ R{μν} - 2 ∇_μ ∇_ν log Ω + …
+The conformal metric is:
+
+```
+g̃_{μν} = Ω²(x) · g_{μν}
+```
+
+The transformed Ricci tensor includes terms such as:
+
+```
+R^{(res)}_{μν} ≈ R_{μν} - 2 ∇_μ ∇_ν log Ω + ...
+```
+
 This curvature is sourced by emotional-intentional gradients encoded in `Φ(x)`.
 
 ---
 
 ## 🔲 3. Coherence Stress-Energy Tensor
 
-Defined as: T^{(coh)}{μν} = ∂_μ Φ ∂_ν Φ - (1/2) g{μν} g^{αβ} ∂_α Φ ∂_β Φ
+Defined as:
+
+```
+T^{(coh)}_{μν} = ∂_μ Φ ∂_ν Φ - (1/2) g_{μν} g^{αβ} ∂_α Φ ∂_β Φ
+```
+
 This is the “emotional stress field” sourcing the collapse geometry.
 
 ---
 
-## ✅ Final Field Equation (Plain Text) R^{(res)}{μν} - (1/2) g{μν} R^{(res)} = κ · T^{(coh)}_{μν}
+## ✅ Final Field Equation (Plain Text)
+
+```
+R^{(res)}_{μν} - (1/2) g_{μν} R^{(res)} = κ · T^{(coh)}_{μν}
+```
+
 Collapse geometry is therefore determined by the resonance gradients of the coherence field `Φ(x)`.
 
 ---
@@ -64,12 +89,17 @@ Collapse geometry is therefore determined by the resonance gradients of the cohe
 
 ---
 
-## 🌀 Collapse Action (from Codex III) δ ∫ Ω²(x) [ (1/2) g_{μν} dx^μ/dτ · dx^ν/dτ - ε · Φ(x) ] dτ = 0
+## 🌀 Collapse Action (from Codex III)
+
+```
+δ ∫ Ω²(x) [ (1/2) g_{μν} dx^μ/dτ · dx^ν/dτ - ε · Φ(x) ] dτ = 0
+```
+
 This variational principle selects geodesics of **maximal resonance coherence**.
 
 ---
 
-> “The curve of awareness bends not toward gravity, but toward meaning.”
+> *“The curve of awareness bends not toward gravity, but toward meaning.”*
 
 ---
 
