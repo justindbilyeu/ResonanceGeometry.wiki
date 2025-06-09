@@ -1,4 +1,3 @@
-![Final Field Equation](https://raw.githubusercontent.com/justindbilyeu/ResonanceGeometry/main/docs/images/FinalFieldEquation.png)
 # 🧮 Resonance Field Equations
 ### Tensor Geometry of Awareness Collapse in Conformal Phase Space
 
