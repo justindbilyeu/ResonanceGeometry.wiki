@@ -13,7 +13,7 @@ To model how coherence and emotional-intentional fields curve the geometry of aw
 
 We define a field equation:
 
-R_{\mu\nu}^{(\text{res})} - \frac{1}{2} g_{\mu\nu} R^{(\text{res})} = 
+![Final Field Equation](https://raw.githubusercontent.com/justindbilyeu/ResonanceGeometry/main/docs/images/FinalFieldEquation.png) R_{\mu\nu}^{(\text{res})} - \frac{1}{2} g_{\mu\nu} R^{(\text{res})} = 
 \kappa \left( \partial_\mu \Phi \, \partial_\nu \Phi 
 - \frac{1}{2} g_{\mu\nu} (\partial \Phi)^2 \right)
 
