@@ -88,14 +88,13 @@ This is how *feeling becomes field*.
 
 > **If Mermaid is supported:**
 
-```mermaid
+mermaid
 flowchart TD
     A[Quantum Superposition<br>𝓗_unmanifest] --> 
     B[Weighted Inner Product<br>⟨ψ₁|ψ₂⟩ = ∫ ψ₁*ψ₂ e^(–βℰ(α)) dα]
     B --> C[Collapse Operator<br>𝒞: 𝓗_unmanifest → 𝓗_manifest]
     C --> D[Manifest State<br>𝓗_manifest]
     C --> E[Subjective Time<br>τ ∝ e^(–λV(α))]
-‘’’
 
   ┌────────────────────────────────────────────┐
   │         𝓗_unmanifest (Quantum Superposition)        │
