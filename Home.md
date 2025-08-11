@@ -22,7 +22,7 @@ It models reality as a structured field of resonance where <strong>form is froze
 <ol>
 <li>
 <p><strong>Awareness Projects Possibility</strong><br>
-$\mathcal{C}: \mathcal{H}<em>{\text{unmanifest}} \to \mathcal{H}</em>{\text{manifest}}, \quad \ker(\mathcal{C}) = \emptyset$</p>
+C:Hunmanifest​→Hmanifest​,ker(C)=∅
 </li>
 <li>
 <p><strong>Form Is Frozen Resonance</strong><br>
