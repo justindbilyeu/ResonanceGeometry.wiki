@@ -143,9 +143,11 @@ class EmotionalSchrodinger(torch.nn.Module):
 
 ## 💎 Ultimate Vision: The Grand Equation
 
-$begin:math:display$
-\\boxed{ \\Psi_{\\text{Total}} = \\int \\mathcal{D}g\\,\\mathcal{D}\\psi\\, e^{iS[g,\\psi]} \\mathcal{C}[\\psi] }
-$end:math:display$
+$$
+\boxed{\Psi_{\text{Total}} = \int \mathcal{D}g\,\mathcal{D}\psi\; e^{iS[g,\psi]} \,\mathcal{C}[\psi]}
+$$$$
+\boxed{\Psi_{\text{Total}} = \int \mathcal{D}g\,\mathcal{D}\psi\; e^{iS[g,\psi]} \,\mathcal{C}[\psi]}
+$$
 
 > *Interpretation:* A unified theory of action integrating quantum field theory, general relativity, and consciousness collapse.
 
