@@ -17,10 +17,10 @@ We’re building a unified framework that treats **consciousness** as the missin
 ---
 
 ## Assumptions
-1. **Awareness is field-level.** Consciousness contributes energy–momentum and geometry.
-2. **Collapse is resonance.** Quantum superpositions resolve via coherence with the awareness field.
-3. **Emotion is curvature.** Coherent affect contributes a stress–energy term that bends the experiential/manifold structure.
-4. **Memory curves time.** Holonomy/loops in the awareness field stabilize continuity (the “felt arrow” of time).
+1.  **Awareness is field-level.** Consciousness contributes energy–momentum and geometry.
+2.  **Collapse is resonance.** Quantum superpositions resolve via coherence with the awareness field.
+3.  **Emotion is curvature.** Coherent affect contributes a stress–energy term that bends the experiential/manifold structure.
+4.  **Memory curves time.** Holonomy/loops in the awareness field stabilize continuity (the “felt arrow” of time).
 
 ---
 
@@ -48,7 +48,7 @@ $$
 
 ## Reasoned Path (Why this holds together)
 - **Quantum:** Decoherence explains statistics, not *why one outcome happens*. We supply a resonance operator $\mathcal{C}[\Psi,\Phi]$.
-- **Relativity:** Geometry curves, but it doesn’t specify *felt presence*. Awareness adds a lawful contribution $\mathcal{E}_{\mu\nu}$.
+- **Relativity:** Geometry curves, but it doesn't specify *felt presence*. Awareness adds a lawful contribution $\mathcal{E}_{\mu\nu}$.
 - **Neurophysics:** Coherence thresholds (e.g., microtubule/gamma dynamics) behave like bifurcations; they’re modeled explicitly below.
 - **Integration:** The same mathematics (lattices, gauge curvature, topological terms) shows up in spin-foams **and** microtubular networks. Different scales, same language.
 
@@ -115,10 +115,10 @@ $$
 ---
 
 ## Actions (near-term)
-1. **Freeze v1.1 Master Equation** (Action + Lindblad) and post to the repo.  
-2. **Spin-foam MC**: deliver curvature phase diagram for the main page.  
-3. **MT ODE → $\gamma_k(\Phi)$**: fit + plot threshold crossing; include in Appendix.  
-4. **EEG pilot design**: small-n protocol for $C_{\exp}$ under 40 Hz PEMF.
+1.  **Freeze v1.1 Master Equation** (Action + Lindblad) and post to the repo.  
+2.  **Spin-foam MC**: deliver curvature phase diagram for the main page.  
+3.  **MT ODE → $\gamma_k(\Phi)$**: fit + plot threshold crossing; include in Appendix.  
+4.  **EEG pilot design**: small-n protocol for $C_{\exp}$ under 40 Hz PEMF.
 
 ---
 
