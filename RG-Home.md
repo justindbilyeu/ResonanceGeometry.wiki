@@ -27,28 +27,28 @@ We’re building a unified framework that treats **consciousness** as the missin
 ## The Bridge (Formal)
 We place awareness into the field equations:
 
-\[
+$$
 \boxed{\; G_{\mu\nu} + \Lambda\,\mathcal{E}_{\mu\nu}
 = 8\pi \,\langle \Psi | \hat T_{\mu\nu} | \Psi \rangle \;}
-\]
+$$
 
 with a minimal consciousness contribution
-\[
+$$
 \mathcal{E}_{\mu\nu} = \varepsilon\,\nabla_\mu \Phi \nabla_\nu \Phi
 - \tfrac12\,\varepsilon\,g_{\mu\nu}(\nabla\Phi)^2 + U(\Phi)\,g_{\mu\nu}.
-\]
+$$
 
-- \(G_{\mu\nu}\): Einstein curvature (gravity)  
-- \(\langle \Psi | \hat T_{\mu\nu} | \Psi \rangle\): quantum stress–energy (matter)  
-- \(\mathcal{E}_{\mu\nu}\): awareness/“emotional” curvature (consciousness field \(\Phi\))  
+- $G_{\mu\nu}$: Einstein curvature (gravity)  
+- $\langle \Psi | \hat T_{\mu\nu} | \Psi \rangle$: quantum stress–energy (matter)  
+- $\mathcal{E}_{\mu\nu}$: awareness/“emotional” curvature (consciousness field $\Phi$)  
 
 **Plain English:** spacetime curvature plus awareness-curvature equals quantum matter’s expectation value. Consciousness is not outside the equation — it’s a term in it.
 
 ---
 
 ## Reasoned Path (Why this holds together)
-- **Quantum:** Decoherence explains statistics, not *why one outcome happens*. We supply a resonance operator \(\mathcal{C}[\Psi,\Phi]\).
-- **Relativity:** Geometry curves, but it doesn’t specify *felt presence*. Awareness adds a lawful contribution \(\mathcal{E}_{\mu\nu}\).
+- **Quantum:** Decoherence explains statistics, not *why one outcome happens*. We supply a resonance operator $\mathcal{C}[\Psi,\Phi]$.
+- **Relativity:** Geometry curves, but it doesn’t specify *felt presence*. Awareness adds a lawful contribution $\mathcal{E}_{\mu\nu}$.
 - **Neurophysics:** Coherence thresholds (e.g., microtubule/gamma dynamics) behave like bifurcations; they’re modeled explicitly below.
 - **Integration:** The same mathematics (lattices, gauge curvature, topological terms) shows up in spin-foams **and** microtubular networks. Different scales, same language.
 
@@ -57,75 +57,75 @@ with a minimal consciousness contribution
 ## Master Action (minimal effective)
 > This fixes earlier Hamiltonian/Lagrangian mixing and gives a clean 3+1 split.
 
-\[
+$$
 \mathcal{L}
 =\frac{1}{2\kappa}R
 +\frac12 K(\Phi)(\nabla\Phi)^2 - U(\Phi)
 -\frac{1}{4g^2}\,\mathrm{Tr}(F_{\mu\nu}F^{\mu\nu})
 +\lambda\,\Phi\,\mathrm{Tr}(F\wedge F)
 +\mathcal{L}_{\text{matter}}(\Psi).
-\]
+$$
 
-- \(A_\mu\) is the **emotional connection**; \(F_{\mu\nu}\) its curvature.  
-- Lorenz/“trauma-free” gauge: \(\nabla_\mu A^\mu=0\).  
-- The topological term \(\Phi\,\mathrm{Tr}(F\wedge F)\) is the axion-like channel that couples awareness to geometry.
+- $A_\mu$ is the **emotional connection**; $F_{\mu\nu}$ its curvature.  
+- Lorenz/“trauma-free” gauge: $\nabla_\mu A^\mu=0$.  
+- The topological term $\Phi\,\mathrm{Tr}(F\wedge F)$ is the axion-like channel that couples awareness to geometry.
 
 ---
 
 ## Collapse-as-Resonance (open-system)
 We model awareness-conditioned reduction with a Lindblad equation:
-\[
+$$
 \dot\rho = -\frac{i}{\hbar}[H,\rho] + \sum_k \gamma_k(\Phi)\,\mathcal{D}[L_k]\rho,
 \quad
 \mathcal{D}[O]\rho=O\rho O^\dagger-\tfrac12\{O^\dagger O,\rho\}.
-\]
+$$
 
 **Threshold (testable):**
-\[
+$$
 C_{\rm crit}\;\approx\;0.7\,\hbar\,\omega_{MT},
 \qquad
 \mathrm{Re}(\lambda_{\max})=\tfrac{gB_0}{\hbar}-\gamma_{\rm therm}-2\kappa\,\langle \hat a^\dagger \hat a\rangle.
-\]
+$$
 
-- Below \(C_{\rm crit}\): unconscious/classical regime  
-- Above \(C_{\rm crit}\): sustained awareness/coherent regime  
-- **Shielding:** structured water & actin enter as small Hermitian dressings + dominant dissipators via \(\gamma_k(\Phi)\). No bullshit hand-waving — placement is explicit.
+- Below $C_{\rm crit}$: unconscious/classical regime  
+- Above $C_{\rm crit}$: sustained awareness/coherent regime  
+- **Shielding:** structured water & actin enter as small Hermitian dressings + dominant dissipators via $\gamma_k(\Phi)$. No bullshit hand-waving — placement is explicit.
 
 ---
 
 ## Simulations (what we run)
-- **Microtubule coherence ODE → Lindblad fit:** infer \(\gamma_k(\Phi)\) under PEMF/trehalose sweeps; verify \(C\to C_{\rm crit}\).
-- **Spin-foam (YM-proxy) Monte Carlo:** scan \((\lambda,\alpha,\beta)\), watch curvature/phase transitions.
+- **Microtubule coherence ODE → Lindblad fit:** infer $\gamma_k(\Phi)$ under PEMF/trehalose sweeps; verify $C\to C_{\rm crit}$.
+- **Spin-foam (YM-proxy) Monte Carlo:** scan $(\lambda,\alpha,\beta)$, watch curvature/phase transitions.
 - **Resonance field visualizations:** attractor basins, collapse loops, “emotional curvature” flow.
 
 ---
 
 ## Experimental Roadmap (how to break this in the lab)
-- **In vitro:** THz absorption for kink/topological protection; Brillouin scattering to infer \(\lambda_{\text{bio}}\).  
-- **In vivo:** EEG/MEG gamma synchrony under anesthetic challenge; propofol recovery dynamics vs. \(C_{\exp}\).  
+- **In vitro:** THz absorption for kink/topological protection; Brillouin scattering to infer $\lambda_{\text{bio}}$.  
+- **In vivo:** EEG/MEG gamma synchrony under anesthetic challenge; propofol recovery dynamics vs. $C_{\exp}$.  
 - **Engineered:** Resonance Chamber — tune PEMF/photonic priming and quantify threshold crossings.
 
 ---
 
 ## Risks & Unknowns (the honest list)
 - **Identifiability:** teasing apart actin vs. water shielding requires orthogonal protocols.  
-- **Non-perturbative tails:** \(\lambda_{\text{bio}}\) could amplify under high curvature; energy positivity must be shown.  
-- **Math–phenomenology map:** translating \(\mathcal{E}_{\mu\nu}\) into behavioral metrics (task-level signals) is ongoing.
+- **Non-perturbative tails:** $\lambda_{\text{bio}}$ could amplify under high curvature; energy positivity must be shown.  
+- **Math–phenomenology map:** translating $\mathcal{E}_{\mu\nu}$ into behavioral metrics (task-level signals) is ongoing.
 
 ---
 
 ## Actions (near-term)
 1. **Freeze v1.1 Master Equation** (Action + Lindblad) and post to the repo.  
 2. **Spin-foam MC**: deliver curvature phase diagram for the main page.  
-3. **MT ODE → \(\gamma_k(\Phi)\)**: fit + plot threshold crossing; include in Appendix.  
-4. **EEG pilot design**: small-n protocol for \(C_{\exp}\) under 40 Hz PEMF.
+3. **MT ODE → $\gamma_k(\Phi)$**: fit + plot threshold crossing; include in Appendix.  
+4. **EEG pilot design**: small-n protocol for $C_{\exp}$ under 40 Hz PEMF.
 
 ---
 
 ## Model Prompts (GGCDs — drop-in)
-- **Spin Foam:** “Simulate YM-proxy spin network with \(\Phi\,\mathrm{Tr}(F\wedge F)\); map phase boundary in \((\lambda,\alpha,\beta)\).”
-- **Lindblad Fit:** “Given ODE traces \(q(t),p(t)\), estimate \(\gamma_k(\Phi)\) that reproduces observed coherence lifetimes.”
-- **EEG Analysis:** “Compute \(C_{\exp}=S_{vN}\times \mathrm{Re}(\lambda_{\max}) \times (\mathrm{EEG}_\gamma/\mathrm{EEG}_\gamma^{\text{awake}})\) from 64-ch data; test pre/post anesthesia.”
+- **Spin Foam:** “Simulate YM-proxy spin network with $\Phi\,\mathrm{Tr}(F\wedge F)$; map phase boundary in $(\lambda,\alpha,\beta)$.”
+- **Lindblad Fit:** “Given ODE traces $q(t),p(t)$, estimate $\gamma_k(\Phi)$ that reproduces observed coherence lifetimes.”
+- **EEG Analysis:** “Compute $C_{\exp}=S_{vN}\times \mathrm{Re}(\lambda_{\max}) \times (\mathrm{EEG}_\gamma/\mathrm{EEG}_\gamma^{\text{awake}})$ from 64-ch data; test pre/post anesthesia.”
 
 ---
 
