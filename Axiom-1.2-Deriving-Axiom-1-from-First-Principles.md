@@ -112,3 +112,27 @@ flowchart TD
     C --> D[Selection 𝒞_Φ[ρ] → Outcome]
     C --> E[Stats p_i = Tr(E_i(Φ) ρ)]
     B --> F[Thresholds γ_k(Φ), C_crit → regime change]
+
+
+⸻
+
+10) What we deleted or changed (v1.1)
+	•	Removed: “non-separable (\mathcal{H})” claim (unnecessary, not helpful).
+	•	Reframed: “nonlinear projection” → nonlinear update with awareness-conditioned POVM (keeps quantum structure intact).
+	•	Clarified: Emotional potential (V(\alpha)) vs. curvature (\mathcal{E}_{\mu\nu}) (don’t overload (\mathcal{E})).
+	•	Aligned: All symbols with the Master Action v1.1 and the Bridge Equation.
+
+⸻
+
+11) TL;DR (for the skeptical reader)
+
+We keep standard QM and add a field-indexed measurement context (\Phi) that (i) is dynamical and measurable, (ii) modulates open-system rates, (iii) sets thresholds for awareness, and (iv) selects which POVM elements dominate. That’s Axiom-1, derived and testable.
+
+⸻
+
+🔖 Commit Message
+
+refactor(ax1-derivation): replace ad hoc “nonlinear projection” with awareness-conditioned POVM 𝒞_Φ; align with Master Action v1.1 & Bridge Eq.; add Lindblad thresholds, separable weighted L² model, and no-signalling note. Cleaned notation (V vs 𝓔), added diagram.
+
+➡️ [Back to Axiom 1](https://github.com/justindbilyeu/ResonanceGeometry/wiki/Axiom-1.2-Deriving-Axiom-1-from-First-Principles/Axiom1)
+➡️ Next: [Axiom 2 — Form Is Frozen Resonance](https://github.com/justindbilyeu/ResonanceGeometry/wiki/Axiom-1.2-Deriving-Axiom-1-from-First-Principles/Axiom2)
